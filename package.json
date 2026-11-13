@@ -11,7 +11,8 @@
     "check": "node --check src/main.js && node --check src/services.js && node --check src/account-store.js && node --check src/preload.js && node --check src/whatsapp-preload.js && node --check src/instagram-preload.js && node --check src/email/pure.js && node --check src/email/secrets.js && node --check src/email/mail.js && node --check src/renderer/app.js && node --check src/email-ui/preload.js && node --check src/email-ui/compose-pure.js && node --check src/email-ui/app.js",
     "test": "node --test",
     "dist:mac": "electron-builder --mac --arm64",
-    "dist:win": "electron-builder --win --x64"
+    "dist:win": "electron-builder --win --x64",
+    "dist:linux": "electron-builder --linux --x64"
   },
   "devDependencies": {
     "electron": "44.4.3",
@@ -58,6 +59,26 @@
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
       "shortcutName": "DirectHub"
+    },
+    "linux": {
+      "icon": "assets/icon.png",
+      "category": "Network",
+      "maintainer": "Symon <noreply@directhub.invalid>",
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "deb",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "DirectHub-${version}-linux-${arch}.${ext}"
     }
   },
   "dependencies": {
