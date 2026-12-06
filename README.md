@@ -2,7 +2,7 @@
 
 # DirectHub
 
-Hub de comunicação local-first: um invólucro local para várias sessões oficiais do WhatsApp Web e do Instagram Direct, com isolamento persistente por conta.
+Hub de comunicação local-first e de código aberto: um invólucro local para várias sessões oficiais do WhatsApp Web e do Instagram Direct, com isolamento persistente por conta.
 
 ## Baixar
 
@@ -54,13 +54,32 @@ Versão alpha para Windows 10/11 de 64 bits (x64). O código não tem módulos n
 
 A fundação de isolamento, persistência das contas, alternância de sessões e a primeira ponte de contadores não lidos estão prontas. O contador de não lidas do Instagram usa o seletor da receita de Instagram do [Ferdium](https://github.com/ferdium/ferdium-recipes/tree/main/recipes/instagram) (MIT). O cliente IMAP/SMTP, SQLite e a camada de IA local pertencem às fases seguintes do roteiro.
 
+## Compilar
+
+Requer Node.js 20+ e npm.
+
+```bash
+git clone https://github.com/symon-ga/directhub.git
+cd directhub
+npm install
+npm start          # roda do código
+npm test           # testes (node --test)
+npm run check      # confere a sintaxe
+npm run dist:mac   # instalador do Mac (dmg, arm64)
+npm run dist:win   # instalador do Windows (NSIS, x64)
+npm run dist:linux # AppImage e .deb (x64)
+```
+
+Os instaladores saem em `dist/`. Se o `npm start` sair sem abrir nada (relatado no Windows com npm 11, não reproduzido aqui), rode `node node_modules/electron/install.js` e tente de novo.
+
+## Contribuir
+
+O DirectHub é código aberto e aceita contribuições. Leia o [CONTRIBUTING](CONTRIBUTING.md), o [Código de Conduta](CODE_OF_CONDUCT.md) e, para vulnerabilidades, a [política de segurança](SECURITY.md). Conversa e dúvidas: [Discord do DirectHub](https://discord.gg/pX5K4Q92r).
+
 ## Licença
 
-Código-fonte aberto para leitura e uso, sob a [PolyForm Strict License 1.0.0](LICENSE). Em resumo:
+Código aberto sob a [Apache License 2.0](LICENSE): pode usar, estudar, modificar, redistribuir e usar comercialmente, mantendo o aviso de licença e os créditos ([NOTICE](NOTICE)). A licença inclui concessão de patente e não dá direito sobre o nome e o logo DirectHub.
 
-- **Pode:** baixar, rodar e usar para fins não comerciais (uso pessoal, estudo, pesquisa, organizações sem fins lucrativos).
-- **Não pode:** modificar, criar obras derivadas, redistribuir ou usar comercialmente sem autorização.
-
-Não é "open source" no sentido da OSI; é *source-available*. Para outro tipo de licença, abra uma issue.
+As versões publicadas até a 0.1.0-alpha saíram sob a PolyForm Strict 1.0.0; o titular relicenciou o código para Apache-2.0.
 
 O seletor de não lidas do Instagram vem das receitas do [Ferdium](https://github.com/ferdium/ferdium-recipes) (MIT). WhatsApp e Instagram são marcas da Meta; este projeto não tem relação com ela.

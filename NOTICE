@@ -1,0 +1,13 @@
+DirectHub
+Copyright 2026 Symon (symon-ga)
+
+Este produto inclui material de terceiros:
+
+- Seletor de contador de não lidas do Instagram, adaptado das receitas do Ferdium
+  (https://github.com/ferdium/ferdium-recipes), licença MIT.
+- Dependências npm (imapflow, mailparser, nodemailer e as transitivas), todas sob
+  licenças permissivas (MIT, MIT-0, ISC, BSD); o Electron (MIT) e o Chromium vão
+  empacotados nos instaladores com os próprios avisos.
+
+WhatsApp e Instagram são marcas da Meta Platforms, Inc. Este projeto não tem
+relação com ela. O nome e o logo DirectHub não são licenciados pela Apache-2.0.
