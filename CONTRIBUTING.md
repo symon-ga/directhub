@@ -1,6 +1,6 @@
 # Como contribuir
 
-Obrigado por querer ajudar. O DirectHub é código aberto (Apache-2.0).
+Obrigado por querer ajudar. O DirectHub é código aberto (MIT).
 
 ## Antes de começar
 - Bug ou ideia: abra uma issue (há modelos). Mudança grande: converse antes, na issue ou no [Discord](https://discord.gg/pX5K4Q92r).
@@ -16,7 +16,7 @@ Obrigado por querer ajudar. O DirectHub é código aberto (Apache-2.0).
 4. Preencha o modelo de PR (o que muda, como testou, em qual sistema).
 
 ## Licença das contribuições
-Ao enviar uma contribuição, você declara que tem o direito de enviá-la e a licencia sob a **Apache-2.0** (seção 5 da licença), a mesma do projeto. Assine os commits com `git commit -s` (DCO: https://developercertificate.org). Código gerado por IA vale como seu: revise e responda por ele.
+Ao enviar uma contribuição, você declara que tem o direito de enviá-la e a licencia sob a **Licença MIT**, a mesma do projeto. Assine os commits com `git commit -s` (DCO: https://developercertificate.org). Código gerado por IA vale como seu: revise e responda por ele.
 
 ## Conduta
 Participar significa seguir o [Código de Conduta](CODE_OF_CONDUCT.md).

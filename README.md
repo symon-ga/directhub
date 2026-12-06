@@ -78,8 +78,8 @@ O DirectHub é código aberto e aceita contribuições. Leia o [CONTRIBUTING](CO
 
 ## Licença
 
-Código aberto sob a [Apache License 2.0](LICENSE): pode usar, estudar, modificar, redistribuir e usar comercialmente, mantendo o aviso de licença e os créditos ([NOTICE](NOTICE)). A licença inclui concessão de patente e não dá direito sobre o nome e o logo DirectHub.
+Código aberto sob a [Licença MIT](LICENSE): pode usar, estudar, modificar, redistribuir e usar comercialmente, mantendo o aviso de copyright e de licença. O nome e o logo DirectHub não são licenciados pela MIT.
 
-As versões publicadas até a 0.1.0-alpha saíram sob a PolyForm Strict 1.0.0; o titular relicenciou o código para Apache-2.0.
+A versão 0.1.0-alpha e as anteriores foram publicadas sob a PolyForm Strict 1.0.0; a partir da 0.2.0-alpha o código é MIT.
 
 O seletor de não lidas do Instagram vem das receitas do [Ferdium](https://github.com/ferdium/ferdium-recipes) (MIT). WhatsApp e Instagram são marcas da Meta; este projeto não tem relação com ela.
