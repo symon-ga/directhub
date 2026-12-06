@@ -82,4 +82,4 @@ Código aberto sob a [Licença MIT](LICENSE): pode usar, estudar, modificar, red
 
 A versão 0.1.0-alpha e as anteriores foram publicadas sob a PolyForm Strict 1.0.0; a partir da 0.2.0-alpha o código é MIT.
 
-O seletor de não lidas do Instagram vem das receitas do [Ferdium](https://github.com/ferdium/ferdium-recipes) (MIT). WhatsApp e Instagram são marcas da Meta; este projeto não tem relação com ela.
+O seletor de não lidas do Instagram vem das receitas do [Ferdium](https://github.com/ferdium/ferdium-recipes) (MIT). Os ícones de WhatsApp e Instagram são do [Simple Icons](https://simpleicons.org) (CC0) e o de e-mail é do [Lucide](https://lucide.dev) (ISC, © Lucide Contributors). WhatsApp e Instagram são marcas da Meta; este projeto não tem relação com ela.
