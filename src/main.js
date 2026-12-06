@@ -400,6 +400,33 @@ function registerIpc() {
   });
 }
 
+const WIN_APP_ID = 'com.symonga.directhub';
+
+// Windows guarda no atalho fixado o comando, o nome e o ícone da janela. Sem eles, fixar o
+// DirectHub rodando do código (electron.exe .) cria um atalho que abre o Electron puro.
+// assets/icon.ico sai do icon.png (16 a 256 px); gerado em userData, a barra mostrava o ícone em branco.
+function windowsIconPath() {
+  return app.isPackaged ? process.execPath : path.join(__dirname, '..', 'assets', 'icon.ico');
+}
+
+function setWindowsTaskbarDetails(win) {
+  const quote = (value) => `"${value}"`;
+  const relaunchCommand = app.isPackaged
+    ? quote(process.execPath)
+    : `${quote(process.execPath)} ${quote(app.getAppPath())}`;
+  try {
+    win.setAppDetails({
+      appId: WIN_APP_ID,
+      appIconPath: windowsIconPath(),
+      appIconIndex: 0,
+      relaunchCommand,
+      relaunchDisplayName: 'DirectHub'
+    });
+  } catch (err) {
+    console.warn(`taskbar: ${err.message}`);
+  }
+}
+
 function createMainWindow() {
   mainWindow = new BrowserWindow({
     width: 1440,
@@ -419,6 +446,7 @@ function createMainWindow() {
     }
   });
 
+  if (process.platform === 'win32') setWindowsTaskbarDetails(mainWindow);
   mainWindow.loadFile(path.join(__dirname, 'renderer', 'index.html'));
   mainWindow.on('resize', layoutViews);
   mainWindow.on('closed', () => {
@@ -437,7 +465,7 @@ function createMainWindow() {
 // O nome do app deriva a pasta de dados; fixar a antiga mantém as sessões logadas.
 app.setName('DirectHub');
 app.setPath('userData', path.join(app.getPath('appData'), 'direct-hub'));
-if (process.platform === 'win32') app.setAppUserModelId('com.symonga.directhub');
+if (process.platform === 'win32') app.setAppUserModelId(WIN_APP_ID);
 
 // Duas instâncias na mesma userData brigam pelas partições: a segunda só foca a primeira.
 if (!app.requestSingleInstanceLock()) {
